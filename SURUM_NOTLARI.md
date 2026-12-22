@@ -1,8 +1,10 @@
 # Sürüm notları
 
-## v1.0 - 22.12.2026 (yayın düzeltmesi)
+## 22.12.2026 - Microsoft Store desteği
 
-İlk yayın.
+- Paket artık **Microsoft Store (Tam) 1.1.5.0 ve sonrası** ile çalışır. Daha eski Store sürümleri ve Demo paketi görmez.
+- ZIP yerine tek dosyalık kurucu geldi: `SportingDirector27_GercekDunya_Kurucu.exe`. Oyunun klasörünü her bilgisayarda kendisi bulur.
+- Store sürümü için gereken ad eşleme dosyası (`data/kod_adlari.json`) eklendi.
 
 ### İçerik
 - 2.027 kulüp logosu, 131 lig logosu, 17 turnuva + 10 kupa görseli, 215 bayrak
@@ -15,23 +17,16 @@
 - Gerçek dünya veritabanı dosyaları: 402 dosya (141 MB, `data/`)
 - Gerçek teknik direktör / başkan adları, UEFA turnuva adları, gerçek basın kuruluşları
 
-### Kurulum
-1. `SD27_Gercek_Dunya_Veritabani_v1.0.zip` dosyasını indirin ve bir klasöre tamamen çıkarın.
-2. `kur.bat` → `[1]` Steam / Masaüstü sürümü.
-3. Oyun: **Yeni Kariyer → Veritabanını seç → GERÇEK DÜNYA VERİTABANI**.
-
-### Önemli düzeltme
-- Microsoft Store sürümü hayali adlarla ve lisanssız içerikle derlenir; mod paketlerini taramaz. Önceki yayındaki "Microsoft Store Tam/Demo desteklenir" ifadesi yanlıştı ve kaldırıldı. Paket yalnızca **Steam / masaüstü** sürümü içindir; kurulum menüsündeki Store seçenekleri kaldırıldı.
-- Gerçek dünya veritabanı dosyaları (`data/`, 402 dosya) pakete eklendi.
+### Microsoft Store sürümüne kurulum
+1. Oyunu Microsoft Store'dan **1.1.5.0 veya daha yeni** sürüme güncelleyin.
+2. Oyunu bir kez açıp kapatın.
+3. Aşağıdaki `SportingDirector27_GercekDunya_Kurucu.exe` dosyasını indirip çalıştırın. Store klasörünü kendisi bulur.
+4. **Kurulumu Başlat** deyin, bitmesini bekleyin.
+5. Oyunu açın: **Yeni Kariyer → GERÇEK DÜNYA VERİTABANI**.
 
 ### Teknik
-- Paket kimliği: `gercek_dunya` · tür: `licensed` · sürüm: `1.0` · yazar: `SD27`
-- ZIP: 748.429.691 bayt (713,8 MiB), 40.737 giriş
-- Kurulum sonrası: 40.732 dosya, 876,7 MB
-- SHA-256: `9e265b179315842ed7e85eb17c656c1bb8d09b69714d3e1942a7b52ef8cd7f25`
-- Uyumluluk: Steam / masaüstü (Windows) geliştirici sürümü
-- Bağımlılık yok: Windows PowerShell 5.1+ ve Robocopy (`kur.ps1` yalnızca dosya kopyalar)
-- Paket, oyun dosyalarını değiştirmez; yalnızca `user://mods/packs/gercek_dunya/` altına kopyalanır.
+- Dosya: 752.731.846 bayt, 40.755 dosya kurar
+- SHA-256: `6fd77cc719153e7c189f159e6cc46886814c256f9883ef8f70b42181b9316134`
 
 ### Yasal
 Resmî lisanslı ürün değildir; ücretsiz hayran veri paketidir. Hak sahiplerinin talebi üzerine yayından kaldırılır.
