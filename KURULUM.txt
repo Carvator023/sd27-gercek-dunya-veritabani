@@ -1,10 +1,16 @@
 ﻿GERÇEK DÜNYA VERİTABANI (v1.0) - SD27 MOD PAKETİ
 ==================================================
 
-Bu paket SD27'ye gerçek dünya içeriğini ekler: kulüp ve lig logoları,
-oyuncu yüzleri, 2026-27 formaları, stadyum fotoğrafları, teknik heyet
-fotoğrafları, oyuncu kariyer geçmişleri, sponsor / forma üreticisi
-markaları ve gerçek spor basını adları.
+Bu paket SD27'nin Steam / masaüstü (Windows) sürümüne gerçek dünya
+içeriğini ekler: gerçek kulüp ve lig adları, logolar, oyuncu yüzleri,
+2026-27 formaları, stadyum ve teknik heyet fotoğrafları, oyuncu kariyer
+geçmişleri, sponsor / forma üreticisi markaları ve gerçek spor basını.
+Paketle birlikte gerçek dünya veritabanı dosyaları (data/, 402 dosya)
+da gelir.
+
+ÖNEMLİ - Microsoft Store sürümü: Mağaza sürümü hayali adlarla ve
+lisanssız içerikle derlenir; mod paketlerini taramaz. Bu paket yalnızca
+Steam / masaüstü sürümünde çalışır.
 
 Paket oyun dosyalarını DEĞİŞTİRMEZ; yalnızca kullanıcı veri klasörüne
 kopyalanır ve oyun içinden seçilir.
@@ -14,11 +20,7 @@ EN KOLAY KURULUM (ÖNERİLEN)
 1) Bu ZIP dosyasını bir klasöre tamamen çıkarın
    (sağ tık > Tümünü ayıkla...).
 2) Çıkan klasördeki "kur.bat" dosyasına çift tıklayın.
-3) Menüden sürümünüzü seçin:
-     [1] Microsoft Store - Tam sürüm
-     [2] Microsoft Store - Demo
-     [3] Steam / Masaüstü sürümü
-     [4] Hepsi
+3) Menüden [1] Steam / Masaüstü sürümü seçeneğini seçin.
 4) "Kurulum tamamlandı" mesajından sonra oyunu açın.
 
 Windows "kur.bat" dosyasını güvenlik nedeniyle engellerse:
@@ -29,22 +31,17 @@ ELLE KURULUM
 ------------
 ZIP içindeki "gercek_dunya" klasörünü şu klasöre kopyalayın:
 
-  Microsoft Store Tam sürüm : %APPDATA%\SportingDirector27\mods\packs\
-  Microsoft Store Demo      : %APPDATA%\SportingDirector27Demo\mods\packs\
-  Steam / Masaüstü sürümü   : %APPDATA%\Godot\app_userdata\Sd-pro-27-cloud-son 1\mods\packs\
+  Steam / Masaüstü sürümü :
+    %APPDATA%\Godot\app_userdata\Sd-pro-27-cloud-son 1\mods\packs\
 
 Sonuç şöyle olmalı:
   ...\mods\packs\gercek_dunya\pack.json
   ...\mods\packs\gercek_dunya\manifest.json
   ...\mods\packs\gercek_dunya\clubs\ ...
+  ...\mods\packs\gercek_dunya\data\ ...
   ...
 
 %APPDATA% klasörünü açmak için: Win+R > %APPDATA% > Enter
-
-Microsoft Store sürümünde paket görünmezse: mağaza uygulamaları AppData
-yazmalarını sanal klasörde tutabildiği için kur.bat, paketi kurulu
-mağaza sürümünün sanal klasörüne de kopyalar. Paketi elle kurduysanız
-kur.bat dosyasını çalıştırmanız yeterlidir.
 
 KULLANIM
 --------
