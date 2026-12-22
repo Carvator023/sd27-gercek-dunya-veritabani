@@ -1,47 +1,17 @@
-﻿GERÇEK DÜNYA VERİTABANI (v1.0) - SD27 MOD PAKETİ
-==================================================
+﻿GERÇEK DÜNYA VERİTABANI - SD27 MOD PAKETİ
+=========================================
 
-Bu paket SD27'nin Steam / masaüstü (Windows) sürümüne gerçek dünya
-içeriğini ekler: gerçek kulüp ve lig adları, logolar, oyuncu yüzleri,
-2026-27 formaları, stadyum ve teknik heyet fotoğrafları, oyuncu kariyer
-geçmişleri, sponsor / forma üreticisi markaları ve gerçek spor basını.
-Paketle birlikte gerçek dünya veritabanı dosyaları (data/, 402 dosya)
-da gelir.
+GEREKEN SÜRÜM: Microsoft Store (Tam) 1.1.5.0 veya daha yeni.
+Daha eski sürümler ve Demo paketi görmez.
 
-ÖNEMLİ - Microsoft Store sürümü: Mağaza sürümü hayali adlarla ve
-lisanssız içerikle derlenir; mod paketlerini taramaz. Bu paket yalnızca
-Steam / masaüstü sürümünde çalışır.
+KURULUM
+-------
+1) Oyunu bir kez açıp kapatın.
+2) SportingDirector27_GercekDunya_Kurucu.exe dosyasını çalıştırın.
+3) "Kurulumu Başlat" deyin, bitince oyunu açın.
 
-Paket oyun dosyalarını DEĞİŞTİRMEZ; yalnızca kullanıcı veri klasörüne
-kopyalanır ve oyun içinden seçilir.
-
-EN KOLAY KURULUM (ÖNERİLEN)
----------------------------
-1) Bu ZIP dosyasını bir klasöre tamamen çıkarın
-   (sağ tık > Tümünü ayıkla...).
-2) Çıkan klasördeki "kur.bat" dosyasına çift tıklayın.
-3) Menüden [1] Steam / Masaüstü sürümü seçeneğini seçin.
-4) "Kurulum tamamlandı" mesajından sonra oyunu açın.
-
-Windows "kur.bat" dosyasını güvenlik nedeniyle engellerse:
-"Ek bilgi" > "Yine de çalıştır" deyin. Betik yalnızca dosya kopyalar;
-içeriğini Not Defteri ile açıp görebilirsiniz.
-
-ELLE KURULUM
-------------
-ZIP içindeki "gercek_dunya" klasörünü şu klasöre kopyalayın:
-
-  Steam / Masaüstü sürümü :
-    %APPDATA%\Godot\app_userdata\Sd-pro-27-cloud-son 1\mods\packs\
-
-Sonuç şöyle olmalı:
-  ...\mods\packs\gercek_dunya\pack.json
-  ...\mods\packs\gercek_dunya\manifest.json
-  ...\mods\packs\gercek_dunya\clubs\ ...
-  ...\mods\packs\gercek_dunya\data\ ...
-  ...
-
-%APPDATA% klasörünü açmak için: Win+R > %APPDATA% > Enter
+Masaüstü sürümü: kurucuda "Değiştir" ile şu klasörü seçin:
+  %APPDATA%\Godot\app_userdata\Sd-pro-27-cloud-son 1\mods\packs\gercek_dunya
 
 KULLANIM
 --------
@@ -57,8 +27,7 @@ KULLANIM
 
 KALDIRMA
 --------
-Klasördeki "kaldir.bat" dosyasını çalıştırın ya da yukarıdaki
-...\mods\packs\gercek_dunya klasörünü elle silin.
+Kurucuyu açıp "Kaldır" deyin. Kayıtlı oyunlar silinmez.
 
 YASAL NOT
 ---------
