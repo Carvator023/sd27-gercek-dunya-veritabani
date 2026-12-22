@@ -1,9 +1,15 @@
 REAL WORLD DATABASE (v1.0) - SD27 MOD PACK
 ==========================================
 
-This pack adds real-world content to SD27: club and league logos, player
-faces, 2026-27 kits, stadium photos, staff photos, player career
-histories, sponsor / kit maker brands and real sports press names.
+This pack adds real-world content to the Steam / desktop (Windows) build
+of SD27: real club and league names, logos, player faces, 2026-27 kits,
+stadium and staff photos, player career histories, sponsor / kit maker
+brands and real sports press. The full real-world database files (data/,
+402 files) are also included with the pack.
+
+IMPORTANT - Microsoft Store build: the Store build is compiled with
+fictional names and unlicensed content; it does not scan mod packs. This
+pack works only with the Steam / desktop build.
 
 The pack does NOT modify the game files. It is copied into the user data
 folder and selected inside the game.
@@ -12,11 +18,7 @@ EASIEST INSTALL (RECOMMENDED)
 -----------------------------
 1) Extract the whole ZIP file into a folder (right click > Extract All...).
 2) Double-click "kur.bat" in the extracted folder.
-3) Choose your edition:
-     [1] Microsoft Store - Full (Sporting Director 27)
-     [2] Microsoft Store - Demo (Sporting Director 27 Demo)
-     [3] Steam / Desktop build
-     [4] All
+3) Choose [1] Steam / Desktop build.
 4) After "Kurulum tamamlandi", start the game.
 
 If Windows SmartScreen warns about kur.bat: "More info" > "Run anyway".
@@ -26,14 +28,13 @@ MANUAL INSTALL
 --------------
 Copy the "gercek_dunya" folder from the ZIP into:
 
-  Microsoft Store - Full : %APPDATA%\SportingDirector27\mods\packs\
-  Microsoft Store - Demo : %APPDATA%\SportingDirector27Demo\mods\packs\
-  Steam / Desktop build  : %APPDATA%\Godot\app_userdata\Sd-pro-27-cloud-son 1\mods\packs\
+  Steam / Desktop build : %APPDATA%\Godot\app_userdata\Sd-pro-27-cloud-son 1\mods\packs\
 
 The result should look like:
   ...\mods\packs\gercek_dunya\pack.json
   ...\mods\packs\gercek_dunya\manifest.json
   ...\mods\packs\gercek_dunya\clubs\ ...
+  ...\mods\packs\gercek_dunya\data\ ...
   ...
 
 To open %APPDATA%: press Win+R, type %APPDATA% and press Enter.
