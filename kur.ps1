@@ -5,6 +5,8 @@
 #  kur.bat      -> kurulum menüsü
 #  kaldir.bat   -> kaldırma menüsü (bu dosyayı -Kaldir ile açar)
 #
+#  Yalnızca Steam / masaüstü sürümü desteklenir. Microsoft Store
+#  sürümü hayali verilerle derlenir ve mod paketlerini taramaz.
 #  Bu betik yalnızca dosya kopyalar / siler; oyun dosyalarına dokunmaz.
 # ============================================================
 param([switch]$Kaldir)
@@ -15,12 +17,9 @@ $PackName  = 'Gerçek Dünya Veritabanı'
 $PackVer   = '1.0'
 $Src       = Join-Path $PSScriptRoot $PackId
 $AppData   = $env:APPDATA
-$LocalData = $env:LOCALAPPDATA
 
 $Targets = @(
-  [pscustomobject]@{ Num = '1'; Key = 'store'; Ad = 'Microsoft Store - Tam sürüm (Sporting Director 27)'; Appx = 'Kbra.SportingDirector27';     Sub = @('SportingDirector27') }
-  [pscustomobject]@{ Num = '2'; Key = 'demo';  Ad = 'Microsoft Store - Demo (Sporting Director 27 Demo)';    Appx = 'Kbra.SportingDirector27Demo'; Sub = @('SportingDirector27Demo') }
-  [pscustomobject]@{ Num = '3'; Key = 'steam'; Ad = 'Steam / Masaüstü sürümü';                               Appx = $null;                         Sub = @('Godot', 'app_userdata', 'Sd-pro-27-cloud-son 1') }
+  [pscustomobject]@{ Num = '1'; Key = 'steam'; Ad = 'Steam / Masaüstü sürümü'; Sub = @('Godot', 'app_userdata', 'Sd-pro-27-cloud-son 1') }
 )
 
 function Show-Header {
@@ -35,22 +34,8 @@ function Show-Header {
 
 function Get-PackDestinations {
   param([pscustomobject]$T)
-  $out = New-Object System.Collections.Generic.List[string]
   $userDir = $T.Sub -join '\'
-  $real = Join-Path $AppData ($userDir + '\mods\packs\' + $PackId)
-  $out.Add($real)
-  if ($T.Appx) {
-    # Mağaza (MSIX) sürümü AppData yazmalarını sanal klasörde tutabiliyor:
-    # kurulu paket varsa oraya da kopyala (gerçek AppData her durumda okunur).
-    $pkgs = @(Get-AppxPackage -Name $T.Appx -ErrorAction SilentlyContinue)
-    foreach ($p in $pkgs) {
-      if ($p.PackageFamilyName) {
-        $virt = Join-Path $LocalData ('Packages\' + $p.PackageFamilyName + '\LocalCache\Roaming\' + $userDir + '\mods\packs\' + $PackId)
-        if (-not $out.Contains($virt)) { $out.Add($virt) }
-      }
-    }
-  }
-  return $out
+  return @(Join-Path $AppData ($userDir + '\mods\packs\' + $PackId))
 }
 
 function Copy-Pack {
@@ -119,9 +104,13 @@ if ($Kaldir) {
 # ------------------------------------------------------------
 #  KURULUM
 # ------------------------------------------------------------
-Write-Host '  Bu paket oyuna gerçek kulüp ve lig adlarını, logoları, formaları, oyuncu'
-Write-Host '  yüzlerini, kariyer geçmişlerini, sponsor markalarını ve gerçek spor basını'
-Write-Host '  adlarını ekler. Oyun dosyalarını değiştirmez.'
+Write-Host '  Bu paket SD27''nin Steam / masaüstü sürümüne gerçek kulüp ve lig'
+Write-Host '  adlarını, logoları, formaları, oyuncu yüzlerini, kariyer geçmişlerini,'
+Write-Host '  sponsor markalarını ve gerçek spor basınını ekler. Oyun dosyalarını'
+Write-Host '  değiştirmez.'
+Write-Host ''
+Write-Host '  Not: Microsoft Store sürümü hayali verilerle derlenir ve mod' -ForegroundColor DarkYellow
+Write-Host '  paketlerini taramaz; bu paket yalnızca Steam / masaüstü sürümünde çalışır.' -ForegroundColor DarkYellow
 Write-Host ''
 
 $pj = Join-Path $Src 'pack.json'
@@ -138,18 +127,16 @@ if (-not ((Test-Path -LiteralPath $pj) -and (Test-Path -LiteralPath $mf))) {
 Write-Host '  Hangi sürüm için kurulsun?'
 Write-Host ''
 foreach ($t in $Targets) { Write-Host ('    [' + $t.Num + '] ' + $t.Ad) }
-Write-Host '    [4] Hepsi'
 Write-Host '    [0] Çıkış'
 Write-Host ''
 
 $chosen = @()
 while ($true) {
-  $sel = (Read-Host '  Seçiminiz (0-4)').Trim()
+  $sel = (Read-Host '  Seçiminiz (0-1)').Trim()
   if ($sel -eq '0') { break }
-  if ($sel -eq '4') { $chosen = $Targets; break }
   $hit = @($Targets | Where-Object { $_.Num -eq $sel })
   if ($hit.Count -gt 0) { $chosen = $hit; break }
-  Write-Host '  Geçersiz seçim. 0-4 arasında bir sayı girin.' -ForegroundColor Yellow
+  Write-Host '  Geçersiz seçim. 0-1 arasında bir sayı girin.' -ForegroundColor Yellow
 }
 
 if ($chosen.Count -eq 0) {
