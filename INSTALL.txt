@@ -1,17 +1,25 @@
-﻿REAL WORLD DATABASE - SD27 MOD PACK
-===================================
+REAL WORLD DATABASE - SD27 MOD PACK (v4.0)
+==========================================
 
-REQUIRES: Microsoft Store (full) version 1.1.5.0 or later.
-Older versions and the Demo do not see the pack.
+REQUIRES:
+- Microsoft Store (Full) version 1.1.5.0 or later
+- Microsoft Store (Demo) version built after 26 Dec 2026
+- itch.io / Steam (Windows, Full and Demo)
+Older versions do not see the pack.
+
+FILE: SportingDirector27_GercekDunya_Kurucu_v4.exe (752,756,422 bytes)
+SHA-256: 3ced377fe71b459051fbfd1e26cf8eb4af820d984091510d644ca51bc8923efd
 
 INSTALL
 -------
-1) Start the game once and close it.
-2) Run SportingDirector27_GercekDunya_Kurucu.exe.
-3) Click "Kurulumu Başlat", then start the game.
+1) Start the game (or demo) once and close it.
+2) Run SportingDirector27_GercekDunya_Kurucu_v4.exe.
+   Microsoft Store and itch.io / Steam installations (Full and Demo)
+   are detected automatically; no manual folder selection is needed.
+3) Select the game(s) you want and click "Install", then start the game.
 
-Desktop build: choose this folder in the installer ("Değiştir"):
-  %APPDATA%\Godot\app_userdata\Sd-pro-27-cloud-son 1\mods\packs\gercek_dunya
+Note: The installer automatically uses English or Turkish based on your
+Windows language. If Windows SmartScreen appears: More info -> Run anyway.
 
 USAGE
 -----
@@ -27,7 +35,7 @@ USAGE
 
 UNINSTALL
 ---------
-Run the installer and choose "Kaldır". Saved games are kept.
+Run the installer, select the game, and click "Remove". Saved games are kept.
 
 LEGAL NOTICE
 ------------
