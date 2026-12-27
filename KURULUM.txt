@@ -1,17 +1,26 @@
-﻿GERÇEK DÜNYA VERİTABANI - SD27 MOD PAKETİ
-=========================================
+GERÇEK DÜNYA VERİTABANI - SD27 MOD PAKETİ (v4.0)
+================================================
 
-GEREKEN SÜRÜM: Microsoft Store (Tam) 1.1.5.0 veya daha yeni.
-Daha eski sürümler ve Demo paketi görmez.
+GEREKEN SÜRÜM:
+- Microsoft Store (Tam) 1.1.5.0 veya daha yeni
+- Microsoft Store (Demo) 26 Aralık 2026 sonrası sürüm
+- itch.io / Steam (Windows, Tam ve Demo)
+Daha eski sürümler paketi görmez.
+
+DOSYA: SportingDirector27_GercekDunya_Kurucu_v4.exe (752.756.422 bayt)
+SHA-256: 3ced377fe71b459051fbfd1e26cf8eb4af820d984091510d644ca51bc8923efd
 
 KURULUM
 -------
-1) Oyunu bir kez açıp kapatın.
-2) SportingDirector27_GercekDunya_Kurucu.exe dosyasını çalıştırın.
-3) "Kurulumu Başlat" deyin, bitince oyunu açın.
+1) Oyunu (veya Demosunu) bir kez açıp kapatın.
+2) SportingDirector27_GercekDunya_Kurucu_v4.exe dosyasını çalıştırın.
+   Bilgisayardaki Microsoft Store ve itch.io / Steam (Tam ve Demo)
+   kurulumları otomatik olarak bulunur; elle klasör seçmeniz gerekmez.
+3) Kurmak istediğiniz oyun(lar)ı işaretleyip "Kur" düğmesine basın,
+   bitince oyunu açın.
 
-Masaüstü sürümü: kurucuda "Değiştir" ile şu klasörü seçin:
-  %APPDATA%\Godot\app_userdata\Sd-pro-27-cloud-son 1\mods\packs\gercek_dunya
+Not: Kurucu Windows diline göre otomatik olarak Türkçe veya İngilizce açılır.
+SmartScreen uyarısı çıkarsa: Ek bilgi -> Yine de çalıştır.
 
 KULLANIM
 --------
@@ -27,7 +36,8 @@ KULLANIM
 
 KALDIRMA
 --------
-Kurucuyu açıp "Kaldır" deyin. Kayıtlı oyunlar silinmez.
+Kurucuyu açıp kaldırmak istediğiniz oyunu seçin ve "Kaldır" deyin.
+Kayıtlı oyunlar silinmez.
 
 YASAL NOT
 ---------
