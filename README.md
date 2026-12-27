@@ -1,5 +1,10 @@
 # SD27 - Gerçek Dünya Veritabanı
 
+> ### ⬇️ Doğrudan Kurucu İndir (752,8 MB — Tüm Logo, Yüz, Forma ve Gerçek Veritabanı)
+> **[SportingDirector27_GercekDunya_Kurucu_v4.exe dosyasını indirmek için buraya tıklayın](https://github.com/Carvator023/sd27-gercek-dunya-veritabani/releases/latest/download/SportingDirector27_GercekDunya_Kurucu_v4.exe)**
+>
+> ⚠️ **Önemli:** GitHub'daki yeşil **`Code → Download ZIP`** veya **`Source code (zip)`** seçeneğinden indirmeyin — onlar yalnızca metin dosyalarını içerir (içi boştur). Gerçek 752,8 MB'lık kurulum dosyası yukarıdaki doğrudan indirme linkinde ve [Releases](../../releases/latest) sayfasındaki **Assets** bölümündedir.
+
 **Sporting Director 27 (SD27)** için ücretsiz, hayran yapımı veri paketi. Oyunun **Microsoft Store (Tam 1.1.5.0+ ve Demo)** ve **itch.io / Steam (Windows, Tam ve Demo)** sürümlerine gerçek dünya içeriğini ekler: gerçek kulüp ve lig adları, logolar, oyuncu yüzleri, 2026-27 formaları, stadyum ve teknik heyet fotoğrafları, oyuncu kariyer geçmişleri, sponsor / forma üreticisi markaları ve gerçek spor basını. Paketle birlikte gerçek dünya veritabanı dosyaları (`data/`, 402 dosya) da gelir.
 
 > **Önemli:** Microsoft Store Tam sürümünde **1.1.5.0 veya daha yeni**, Demo sürümünde ise **26 Aralık 2026 sonrası** bir oyun sürümü gerekir; daha eski sürümler paketi görmez. **itch.io / Steam** (Tam ve Demo) sürümleri de desteklenir.
@@ -83,7 +88,7 @@ Bu paket **resmî bir lisanslı ürün değildir** ve SD27 için hazırlanmış 
 > **Requires:** Microsoft Store Full `1.1.5.0+` (or Demo built after 26 Dec 2026), or itch.io / Steam Full & Demo. Older versions do not see the pack.
 
 1. Start the game (or demo) once and close it.
-2. Download `SportingDirector27_GercekDunya_Kurucu_v4.exe` from [Releases](../../releases/latest) ([direct download](../../releases/latest/download/SportingDirector27_GercekDunya_Kurucu_v4.exe)) and run it. It automatically detects both Microsoft Store and itch.io / Steam installations (Full and Demo) and runs in English automatically on English Windows — click **Install**.
+2. Download `SportingDirector27_GercekDunya_Kurucu_v4.exe` from [Releases](../../releases/latest) ([direct download](../../releases/latest/download/SportingDirector27_GercekDunya_Kurucu_v4.exe)) — **do not** use `Code → Download ZIP` or `Source code (zip)` (they only contain text files). Run the `.exe`: it automatically detects both Microsoft Store and itch.io / Steam installations (Full and Demo) and runs in English automatically on English Windows — click **Install**.
 3. In game: **Yeni Kariyer** (New Career) → choose **GERÇEK DÜNYA VERİTABANI** (Real World Database) on the database screen.
 
 *Not an officially licensed product. Club crests, league logos, brands, photos and press names belong to their respective owners. Free, non-commercial fan content; removed upon rights holders' request.*
